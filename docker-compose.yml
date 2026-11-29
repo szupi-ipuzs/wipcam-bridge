@@ -27,6 +27,11 @@ services:
       MTX_AUTHINTERNALUSERS_1_PERMISSIONS_2_ACTION: read
       MTX_PATHDEFAULTS_SOURCE: publisher
       MTX_PATHDEFAULTS_OVERRIDEPUBLISHER: "false"
+      MTX_RTSPTRANSPORTS: tcp
+      MTX_RTMP: "no"
+      MTX_HLS: "no"
+      MTX_WEBRTC: "no"
+      MTX_SRT: "no"
     healthcheck:
       test: ["CMD", "/mediamtx", "--version"]
       interval: 10s
